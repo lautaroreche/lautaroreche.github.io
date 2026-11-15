@@ -1,29 +1,23 @@
-# Personal Portfolio 🌐  
+# Personal Portfolio 🌐
 
 ## Description ℹ️
-This repository contains the code for a **my personal portfolio, which is a web page built with HTML and CSS**.
+Source code of my personal portfolio, live at [lautaroreche.github.io](https://lautaroreche.github.io/). A static site built with HTML, CSS and vanilla JavaScript, hosted on GitHub Pages.
 
-## Features ✨
-- Clean and modern design.  
-- Fully responsive for different screen sizes.  
-- Well-structured and easy-to-modify code.  
+## Structure 🗂️
+- `index.html` → page structure and hero.
+- `css/style.css` → styles and design tokens.
+- `js/portfolio.js` → renders each section from the JSON files.
+- `json/` → content: `projects.json`, `technologies.json`, `experience.json`, `education.json`, `certifications.json`.
 
-## Requirements 📋  
-To view and edit the project, you only need:  
-- An **updated web browser** (Chrome, Firefox, Edge, etc.).  
-- A **code editor** like Visual Studio Code, Sublime Text, or Notepad++.  
+To update the content, edit the JSON files; no build step is needed.
 
-## Installation & Usage 🚀  
-1. Clone this repository or download the files manually:  
-   ```bash
-   git clone https://github.com/lautaroreche/Portfolio
-2. Open the `index.html` file in your web browser.
-
-## Customization 🎨
-You can modify the styles and structure of the page by editing the following files:
-- `index.html` → Main structure of the webpage.
-- `styles.css` → Styling and visual design.
+## Run locally 🚀
+```bash
+git clone https://github.com/lautaroreche/lautaroreche.github.io
+cd lautaroreche.github.io
+python3 -m http.server
+```
+Then open `http://localhost:8000` (the JSON files are loaded with `fetch`, so the page needs to be served rather than opened as a file).
 
 ## Let's Connect! 📧
-If you have any questions or comments, feel free to contact me. I'm always open to discussing new projects and opportunities.
 - **LinkedIn**: [lautaroreche](https://www.linkedin.com/in/lautaroreche/)

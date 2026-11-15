@@ -1,12 +1,12 @@
 [
     {
-        "title": "Daily routine assistant",
-        "tags": "AI, HTML, CSS",
-        "type": "Automation",
+        "title": "Daily Routine Assistant",
+        "tags": "No-code, Built with AI",
+        "type": "Process digitisation",
         "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1790885947/Daily_routine_assistant_logo_hqeb7q.png",
         "public_url": "https://lautaroreche.github.io/daily-routine-assistant/about.html",
         "repo_url": "https://github.com/lautaroreche/daily-routine-assistant/",
-        "summary": "The phone app I built and use every shift as Assistant Lead at a food production site.",
+        "summary": "A web app I designed on my own initiative and built with AI to digitise shift operations at a food production site. I use it every shift as Assistant Lead.",
         "story": [
             {
                 "heading": "Why I built it",
@@ -24,14 +24,45 @@
             },
             {
                 "heading": "How it's built",
-                "text": "A single HTML file with no backend, encrypted and hosted on GitHub Pages. Data stays on the phone."
+                "text": "No-code: I defined what it needed to do and how each workflow should run, and AI wrote the code. The result is a single HTML file with no backend, encrypted and hosted on GitHub Pages. Data stays on the phone."
             }
         ]
     },
     {
-        "title": "Kanboard Web Page",
+        "title": "Ireland Rental Market Analysis",
+        "tags": "Power BI, Power Query, Microsoft Excel",
+        "type": "Data Analytics / BI",
+        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1782748119/logo-ireland-rental-analysis_veljbo.webp",
+        "public_url": "https://app.powerbi.com/view?r=eyJrIjoiNzAwYmUzNjYtMGM2NC00ODI5LWJmYWEtYjQxZGYzZWJkYzgwIiwidCI6IjRjODE4Zjc5LWFiODQtNDU1Mi05YjdjLTJmZTcxNWIwZDBkNSIsImMiOjR9",
+        "repo_url": "https://github.com/lautaroreche/ireland-rental-analysis",
+        "summary": "How Irish rents evolved from 2012 to 2025, by county, property type and number of bedrooms.",
+        "story": [
+            {
+                "heading": "The questions",
+                "text": "I defined two questions before touching the data: which property type increased in price the most, and which counties are the most affordable for family housing (3+ bedrooms) compared with Dublin."
+            },
+            {
+                "heading": "What I did",
+                "items": [
+                    "Took the official RTB Average Monthly Rent Report (RIQ02) published by the CSO, quarterly from 2012 to 2025.",
+                    "Cleaned it in Power Query: kept the 26 counties, removed overlapping aggregate categories to avoid double counting, dropped combinations with no official data and split quarters into year and quarter.",
+                    "Built DAX measures for average rent and growth that recalculate by property type, county or bedroom count depending on the visual."
+                ]
+            },
+            {
+                "heading": "Key findings",
+                "items": [
+                    "Average monthly rent grew 124% nationally, from €612.59 (2012) to €1,370 (2025).",
+                    "Semi-detached houses grew the most (+134%) and apartments the least (+112.87%).",
+                    "Donegal is the most affordable county for family housing, and the absolute monthly gap with Dublin roughly doubled."
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Kanboard",
         "tags": "Python, Django, PostgreSQL, HTML, TailwindCSS",
-        "type": "Full Stack",
+        "type": "Workflow tool",
         "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1771698869/foto-proyecto-kanboard_vtrsag.webp",
         "public_url": "https://lautaroreche.github.io/Kanboard-Web-Page/",
         "repo_url": "https://github.com/lautaroreche/Kanboard-Web-Page",
@@ -45,7 +76,7 @@
                 "heading": "What it does",
                 "items": [
                     "Drag and drop tasks across To do, WIP, On hold and Done; every move is saved in PostgreSQL.",
-                    "Priorities set real deadlines (High 2 days, Medium 7, Low 14) and overdue cards turn red.",
+                    "Priorities set SLA-style deadlines (High 2 days, Medium 7, Low 14) and overdue cards turn red.",
                     "Columns are sorted by urgency, so high-priority work is always on top.",
                     "Private boards per user, protected with Django authentication."
                 ]
@@ -82,37 +113,6 @@
             {
                 "heading": "How it's built",
                 "text": "Server-rendered Django with Tailwind CSS, deployed on Render, PostgreSQL on Neon and product images on Cloudinary."
-            }
-        ]
-    },
-    {
-        "title": "Ireland Rental Analysis",
-        "tags": "Power BI, Power Query, Microsoft Excel",
-        "type": "Data Analytics / BI",
-        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1782748119/logo-ireland-rental-analysis_veljbo.webp",
-        "public_url": "https://app.powerbi.com/view?r=eyJrIjoiNzAwYmUzNjYtMGM2NC00ODI5LWJmYWEtYjQxZGYzZWJkYzgwIiwidCI6IjRjODE4Zjc5LWFiODQtNDU1Mi05YjdjLTJmZTcxNWIwZDBkNSIsImMiOjR9",
-        "repo_url": "https://github.com/lautaroreche/ireland-rental-analysis",
-        "summary": "How Irish rents evolved from 2012 to 2025, by county, property type and number of bedrooms.",
-        "story": [
-            {
-                "heading": "The questions",
-                "text": "I defined two questions before touching the data: which property type increased in price the most, and which counties are the most affordable for family housing (3+ bedrooms) compared with Dublin."
-            },
-            {
-                "heading": "What I did",
-                "items": [
-                    "Took the official RTB Average Monthly Rent Report (RIQ02) published by the CSO, quarterly from 2012 to 2025.",
-                    "Cleaned it in Power Query: kept the 26 counties, removed overlapping aggregate categories to avoid double counting, dropped combinations with no official data and split quarters into year and quarter.",
-                    "Built DAX measures for average rent and growth that recalculate by property type, county or bedroom count depending on the visual."
-                ]
-            },
-            {
-                "heading": "Key findings",
-                "items": [
-                    "Average monthly rent grew 124% nationally, from €612.59 (2012) to €1,370 (2025).",
-                    "Semi-detached houses grew the most (+134%) and apartments the least (+112.87%).",
-                    "Donegal is the most affordable county for family housing, and the absolute monthly gap with Dublin roughly doubled."
-                ]
             }
         ]
     },

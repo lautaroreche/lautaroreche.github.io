@@ -1,15 +1,15 @@
 /* =========================================================
    Lautaro Reche — Portfolio
-   Light mode — Petrol ink / warm Paper / Petrol blue + Amber accent.
+   Light mode — Petrol ink / warm Paper / Petrol blue accents.
    Plain CSS — no Tailwind, no preprocessor.
    ========================================================= */
 
-/* ---------- Tokens (Petrol · Paper · Amber) ---------- */
+/* ---------- Tokens (Petrol · Paper) ---------- */
 :root {
 	--accent:        #0e5a7a;   /* Petrol blue — links, eyebrows, active state */
 	--accent-hover:  #0a4560;   /* deeper Petrol */
 	--accent-glow:   #1a7fa8;   /* lighter Petrol — dots, glows */
-	--accent2:       #b45309;   /* Amber — durations, bullets, highlights */
+	--accent2:       #1a7fa8;   /* light Petrol — bullets, highlights */
 	--bg:            #ffffff;
 	--bg-soft:       #efede7;   /* Paper, one step deeper */
 	--bg-softer:     #f8f7f4;   /* Paper */
@@ -813,9 +813,9 @@ button { font: inherit; }
 	margin: 0 0.15rem;
 	padding: 0.05rem 0.45rem;
 	border-radius: 999px;
-	background: rgba(180, 83, 9, 0.10);
-	border: 1px solid rgba(180, 83, 9, 0.25);
-	color: var(--accent2);
+	background: rgba(14, 90, 122, 0.08);
+	border: 1px solid rgba(14, 90, 122, 0.22);
+	color: var(--accent);
 	font-size: 0.72rem;
 	font-weight: 600;
 	letter-spacing: 0.03em;

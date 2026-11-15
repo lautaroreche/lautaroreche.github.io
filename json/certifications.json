@@ -1,10 +1,9 @@
 [
     {
-        "title": "Google AI Essentials",
-        "institution": "Google",
-        "year": "2026",
-        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1776411259/google_yttlag.webp",
-        "credential_url": "https://www.coursera.org/account/accomplishments/professional-cert/TX5NSK2415H6"
+        "title": "BCS Foundation Certificate in Business Analysis",
+        "institution": "BCS · eCollege",
+        "year": "2027",
+        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1794760858/logo-bcs_imbvyq.jpg"
     },
     {
         "title": "English C1 Advanced",
@@ -12,6 +11,13 @@
         "year": "2026",
         "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1777661109/efset_logo_dy7g5o.webp",
         "credential_url": "https://cert.efset.org/en/eW3vQP"
+    },
+    {
+        "title": "Google AI Essentials",
+        "institution": "Google",
+        "year": "2026",
+        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1776411259/google_yttlag.webp",
+        "credential_url": "https://www.coursera.org/account/accomplishments/professional-cert/TX5NSK2415H6"
     },
     {
         "title": "Google Data Analytics Professional Certificate",
@@ -28,18 +34,18 @@
         "credential_url": "https://www.datacamp.com/completed/statement-of-accomplishment/course/63f73fd1a34e71b4894f8d6dddd67c50b88c3660"
     },
     {
-        "title": "Scientific Computing with Python",
-        "institution": "freeCodeCamp",
-        "year": "2022",
-        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1776411259/freecodecamp_lbqp94.webp",
-        "credential_url": "https://www.freecodecamp.org/certification/lautaroreche/scientific-computing-with-python-v7"
-    },
-    {
         "title": "Agile Fundamentals: Scrum and Kanban",
         "institution": "Udemy",
         "year": "2022",
         "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1776411294/udemy_fmuuu9.webp",
         "credential_url": "https://www.udemy.com/certificate/UC-39d5744f-1353-4e8c-b4ff-c8bb4702f0e6/"
+    },
+    {
+        "title": "Scientific Computing with Python",
+        "institution": "freeCodeCamp",
+        "year": "2022",
+        "image": "https://res.cloudinary.com/dbmamjgiv/image/upload/v1776411259/freecodecamp_lbqp94.webp",
+        "credential_url": "https://www.freecodecamp.org/certification/lautaroreche/scientific-computing-with-python-v7"
     },
     {
         "title": "Web Development",
