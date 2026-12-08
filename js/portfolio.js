@@ -7,15 +7,35 @@
 	var y = document.getElementById('year');
 	if (y) y.textContent = new Date().getFullYear();
 
-	// ---------- Mobile menu ----------
+	// ---------- Nav: mobile menu + scrolled state ----------
+	var nav = document.getElementById('nav');
 	var toggle = document.getElementById('menu-toggle');
 	var menu = document.getElementById('nav-menu');
-	if (toggle && menu) {
-		toggle.addEventListener('click', function () { menu.classList.toggle('open'); });
-		menu.querySelectorAll('.nav-link').forEach(function (l) {
-			l.addEventListener('click', function () { menu.classList.remove('open'); });
-		});
+	function setMenu(open) {
+		if (!menu || !toggle) return;
+		menu.classList.toggle('open', open);
+		nav.classList.toggle('menu-open', open);
+		toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+		toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+		toggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+		document.body.style.overflow = open ? 'hidden' : '';
 	}
+	if (toggle && menu) {
+		toggle.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+		menu.querySelectorAll('.nav-link').forEach(function (l) {
+			l.addEventListener('click', function () { setMenu(false); });
+		});
+		document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+	}
+	// Dark glass over the hero, paper bar once past it
+	var home = document.getElementById('home');
+	function onScroll() {
+		if (!nav || !home) return;
+		nav.classList.toggle('scrolled', window.scrollY > home.offsetHeight - 80);
+	}
+	window.addEventListener('scroll', onScroll, { passive: true });
+	window.addEventListener('resize', onScroll);
+	onScroll();
 
 	// ---------- Active link on scroll ----------
 	var navLinks = document.querySelectorAll('#nav .nav-link');
@@ -156,23 +176,59 @@
 		if (c) c.innerHTML = '<p class="muted">Could not load projects.</p>';
 	});
 
-	// ---------- Skills (grouped) ----------
-	// json/technologies.json: [{ category, items: [{ name, image? }] }]
-	// To add a skill, append { "name": "..." } to a category ("image" is an optional logo URL).
+	// ---------- Skills (bento) ----------
+	// json/technologies.json: [{ category, items: [{ name, image?, icon? }] }]
+	// To add a skill, append { "name": "..." } to a category ("image" = logo URL, "icon" = Font Awesome class).
+	// Each category gets a card style below; unknown categories show as chips.
+	var SKILL_LAYOUT = {
+		'Data & Reporting': 'tiles',
+		'Languages': 'languages',
+		'Process & Operations': 'list',
+		'Tools & Methods': 'chips',
+		'Strengths': 'text'
+	};
+	function skillMark(t, fallbackIcon) {
+		if (t.image) return '<img src="' + esc(t.image) + '" alt="" />';
+		return '<i class="' + esc(t.icon || fallbackIcon) + '"></i>';
+	}
+	var SKILL_BODY = {
+		tiles: function (items) {
+			return '<div class="skill-tiles">' + items.map(function (t) {
+				return '<div class="skill-tile"><span class="skill-tile-mark">' + skillMark(t, 'fa-solid fa-chart-simple') + '</span><span>' + esc(t.name) + '</span></div>';
+			}).join('') + '</div>';
+		},
+		list: function (items) {
+			return '<ul class="skill-list">' + items.map(function (t) {
+				return '<li>' + esc(t.name) + '</li>';
+			}).join('') + '</ul>';
+		},
+		chips: function (items) {
+			return '<div class="skill-chips">' + items.map(function (t) {
+				return '<span class="skill-chip">' + (t.image ? '<img src="' + esc(t.image) + '" alt="" />' : '') + esc(t.name) + '</span>';
+			}).join('') + '</div>';
+		},
+		languages: function (items) {
+			return '<div class="skill-langs">' + items.map(function (t) {
+				var parts = String(t.name).split(' · ');
+				return '<div class="skill-lang"><span class="skill-lang-name">' +
+					(t.image ? '<img src="' + esc(t.image) + '" alt="" />' : '') + esc(parts[0]) + '</span>' +
+					(parts[1] ? '<span class="skill-lang-level">' + esc(parts[1]) + '</span>' : '') + '</div>';
+			}).join('') + '</div>';
+		},
+		text: function (items) {
+			return '<ul class="skill-text">' + items.map(function (t) { return '<li>' + esc(t.name) + '</li>'; }).join('') + '</ul>';
+		}
+	};
 	loadJSON('json/technologies.json').then(function (groups) {
 		var c = document.getElementById('technologies-container');
 		if (!c) return;
 		c.innerHTML = groups.map(function (g) {
-			var chips = (g.items || []).map(function (t) {
-				var mark = t.image
-					? '<img src="' + esc(t.image) + '" alt="" />'
-					: '<span class="chip-dot"></span>';
-				return '<div class="tech-chip">' + mark + '<span>' + esc(t.name) + '</span></div>';
-			}).join('');
+			var layout = SKILL_LAYOUT[g.category] || 'chips';
+			var items = g.items || [];
 			return '' +
-				'<div class="skill-row">' +
-					'<h3 class="skill-row-title">' + esc(g.category) + '</h3>' +
-					'<div class="tech-grid">' + chips + '</div>' +
+				'<div class="skill-card skill-card--' + layout + '">' +
+					'<div class="skill-card-head"><h3>' + esc(g.category) + '</h3></div>' +
+					SKILL_BODY[layout](items) +
 				'</div>';
 		}).join('');
 	}).catch(function (err) {

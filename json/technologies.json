@@ -50,10 +50,12 @@
                 "image": "images/tableau.svg"
             },
             {
-                "name": "Google Sheets"
+                "name": "Google Sheets",
+                "icon": "fa-solid fa-table"
             },
             {
-                "name": "KPI & SLA reporting"
+                "name": "KPI & SLA reporting",
+                "icon": "fa-solid fa-chart-column"
             }
         ]
     },

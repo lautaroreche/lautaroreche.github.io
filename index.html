@@ -6,7 +6,9 @@
 	<meta name="description" content="Lautaro Reche – Process & Operations Analyst | Process Improvement · Automation · Root-Cause Analysis | Excel · SQL · Power BI | EU Citizen · Dublin" />
 	<meta name="keywords" content="portfolio, process analyst, operations analyst, business analysis, process improvement, process mapping, process automation, root-cause analysis, KPI reporting, SLA reporting, Excel, SQL, Power BI, Jira, Python, Dublin, EU citizen" />
 	<meta name="author" content="Lautaro Reche" />
-	<link rel="icon" type="image/png" href="images/atom.png" />
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+	<link rel="icon" type="image/png" href="images/favicon.png" />
+	<link rel="apple-touch-icon" href="images/favicon.png" />
 	<title>Lautaro Reche | Process & Operations Analyst</title>
 
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,65 +23,72 @@
 
 	<!-- Nav -->
 	<nav id="nav">
-		<button id="menu-toggle" aria-label="Toggle menu">
-			<i class="fas fa-bars"></i>
-		</button>
-		<div id="nav-menu" class="nav-inner">
-			<a href="#home" class="nav-link">Home</a>
-			<a href="#projects" class="nav-link">Projects</a>
-			<a href="#technologies" class="nav-link">Skills</a>
-			<a href="#experience" class="nav-link">Experience</a>
-			<a href="#education" class="nav-link">Education</a>
-			<a href="#certifications" class="nav-link">Certifications</a>
-			<a href="#contact" class="nav-link">Contact</a>
+		<div class="nav-bar">
+			<a href="#home" class="nav-brand" aria-label="Lautaro Reche — back to top">
+				<span class="nav-logo"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="3" y="13" width="4.5" height="8" rx="1.2"/><rect x="9.75" y="8" width="4.5" height="13" rx="1.2"/><rect x="16.5" y="3" width="4.5" height="18" rx="1.2"/></svg></span>
+				<span class="nav-name">
+					<span class="nav-name-home">Home</span>
+					<span class="nav-name-full">Lautaro Reche</span>
+				</span>
+			</a>
+			<div id="nav-menu" class="nav-links">
+				<a href="#projects" class="nav-link">Projects</a>
+				<a href="#technologies" class="nav-link">Skills</a>
+				<a href="#experience" class="nav-link">Experience</a>
+				<a href="#education" class="nav-link">Education</a>
+				<a href="#certifications" class="nav-link">Certifications</a>
+				<a href="#contact" class="nav-link nav-link-mobile">Contact</a>
+			</div>
+			<a href="#contact" class="nav-cta">Let's talk <i class="fa-solid fa-arrow-right"></i></a>
+			<button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+				<i class="fa-solid fa-bars"></i>
+			</button>
 		</div>
 	</nav>
 
-	<!-- Home (Phantom-style block with square buttons) -->
+	<!-- Home -->
 	<section id="home">
 		<header class="home-header">
 			<div class="home-main">
-				<span class="status-pill">
-					<span class="dot"></span> Open to work
-				</span>
-
-				<h1 class="home-title">Lautaro Reche.</h1>
-				<h2 class="home-subtitle">
-					<span class="accent">Process</span> &amp; <span class="accent">Operations Analyst</span>.
-				</h2>
+				<h1 class="home-title">Lautaro Reche</h1>
+				<h2 class="home-subtitle">Process &amp; Operations Analyst</h2>
 
 				<p class="home-sub">
-					<strong>4+ years</strong> improving how work gets done across e-commerce operations, incident management and food production.
-					At <strong>Mercado Libre</strong> I mapped a manual validation process and <strong>automated 90%</strong> of it with a Python decision-tree engine. Now <strong>Assistant Lead</strong> in Dublin, I built a web app that digitised production records, traceability and shift handovers.
+					I make operations run with less manual work — mapping how a process really works, automating the repetitive part and measuring the result.
 				</p>
 
 				<div class="home-actions">
 					<a href="mailto:lautaroreche1@gmail.com" class="hero-btn hero-btn-primary">
 						<i class="fa-solid fa-envelope"></i> Contact me
 					</a>
-					<a href="https://www.linkedin.com/in/lautaroreche/" target="_blank" rel="noopener" class="hero-btn hero-btn-icon" title="LinkedIn" aria-label="LinkedIn">
-						<i class="fa-brands fa-linkedin-in"></i>
+					<a href="https://www.linkedin.com/in/lautaroreche/" target="_blank" rel="noopener" class="hero-btn">
+						<i class="fa-brands fa-linkedin-in"></i> LinkedIn <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
 					</a>
-					<a href="https://github.com/lautaroreche" target="_blank" rel="noopener" class="hero-btn hero-btn-icon" title="GitHub" aria-label="GitHub">
-						<i class="fa-brands fa-github"></i>
+					<a href="https://github.com/lautaroreche" target="_blank" rel="noopener" class="hero-btn">
+						<i class="fa-brands fa-github"></i> GitHub <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
 					</a>
 				</div>
 
 				<ul class="home-facts">
-					<li><i class="fa-solid fa-location-dot"></i> Dublin, Ireland</li>
-					<li><i class="fa-solid fa-passport"></i> EU Citizen</li>
-					<li><i class="fa-solid fa-language"></i> Spanish native · English C1</li>
-					<li><i class="fa-solid fa-graduation-cap"></i> BSc Information Systems</li>
+					<li>Dublin · EU Citizen</li>
+					<li>Spanish native · English C1</li>
+					<li>BSc Information Systems</li>
 				</ul>
+			</div>
 
-				<div class="home-tools">
-					<span class="home-tools-label">Working with</span>
-					<span class="home-tool"><img src="https://res.cloudinary.com/dbmamjgiv/image/upload/v1767296780/aue15c5awz6m5sfrevpa.webp" alt="" />Excel</span>
-					<span class="home-tool"><img src="https://res.cloudinary.com/dbmamjgiv/image/upload/v1767296283/aj1xu25igkqt2beeh481.webp" alt="" />SQL</span>
-					<span class="home-tool"><img src="https://res.cloudinary.com/dbmamjgiv/image/upload/v1778692182/power-bi-logo_stwggb.webp" alt="" />Power BI</span>
-					<span class="home-tool"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="" />Jira</span>
-					<span class="home-tool"><img src="https://res.cloudinary.com/dbmamjgiv/image/upload/v1767296271/ffahbnqccm9omg6k6lvi.webp" alt="" />Python</span>
+			<div class="impact-panel">
+				<div class="impact-label"><span>Mercado Libre · Incident Mgmt</span><span>Python</span></div>
+				<div class="impact-main">
+					<span class="impact-num">90%</span>
+					<p>of manual case validations automated with a decision-tree engine</p>
 				</div>
+				<div class="impact-bar"><span></span></div>
+				<div class="impact-stats">
+					<div class="impact-stat"><strong>+60%</strong><span>NPS as Customer Experience Rep.</span></div>
+					<div class="impact-stat"><strong>4+ yrs</strong><span>operations, incidents and data</span></div>
+					<div class="impact-stat"><strong>Now</strong><span>Assistant Lead at Oishii Foods</span></div>
+				</div>
+				<p class="impact-note"><strong>Built</strong> a web app that digitised rosters, checklists, batch traceability, shift handovers and stock counts.</p>
 			</div>
 		</header>
 	</section>
@@ -109,10 +118,10 @@
 			<div class="eyebrow"><span class="line"></span> Toolkit</div>
 			<h2 class="section-title">Skills</h2>
 
-			<div id="technologies-container" class="skill-rows">
-				<span class="tech-chip skel-chip"></span>
-				<span class="tech-chip skel-chip"></span>
-				<span class="tech-chip skel-chip"></span>
+			<div id="technologies-container" class="skills-bento">
+				<div class="skel-edu"></div>
+				<div class="skel-edu"></div>
+				<div class="skel-edu"></div>
 			</div>
 		</div>
 	</section>
@@ -155,7 +164,7 @@
 	</section>
 
 	<!-- Contact -->
-	<section id="contact" class="section section-soft contact section-waves">
+	<section id="contact" class="section contact section-waves">
 		<div class="section-inner">
 			<div class="eyebrow center"><span class="line"></span> Contact <span class="line"></span></div>
 			<h2 class="section-title center">Let's talk</h2>
